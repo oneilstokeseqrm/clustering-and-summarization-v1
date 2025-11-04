@@ -285,6 +285,9 @@ This will run ```terraform -chdir=iac/roots/main apply -destroy ```.
 
 This library is licensed under the Amazon Software License.
 
+---
+*Verification test completed successfully*
+
 
 
 
